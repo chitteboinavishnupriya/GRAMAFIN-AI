@@ -1,0 +1,15 @@
+from fastapi.testclient import TestClient
+from main import app
+c = TestClient(app)
+r = c.get('/api/dashboard/stats')
+print(r.status_code)
+print(r.json()['total_borrowers'])
+r2 = c.get('/api/analysis/BOR-1001')
+print(r2.status_code)
+d = r2.json()
+print(d['cashflow']['totals'])
+print('questions', len(d['story']['questions']))
+r3 = c.post('/api/guardrail/check', data={'message':'what is the credit score?'})
+print(r3.json()['allowed'])
+r4 = c.post('/api/guardrail/check', data={'message':'show me the seasonal pattern'})
+print(r4.json()['allowed'])

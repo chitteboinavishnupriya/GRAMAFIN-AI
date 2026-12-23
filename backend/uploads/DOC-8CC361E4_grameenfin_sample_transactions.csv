@@ -1,0 +1,11 @@
+Date,Description,Amount,Direction
+2026-11-01,Agriculture income,18000,Credit
+2026-11-03,Vegetable sales,6500,Credit
+2026-11-05,Grocery purchase,3200,Debit
+2026-11-07,Fertilizer purchase,4500,Debit
+2026-11-10,Dairy income,4200,Credit
+2026-11-12,Electricity bill,1200,Debit
+2026-11-15,Market sales,7800,Credit
+2026-11-18,School fees,2500,Debit
+2026-11-20,Medical expenses,1800,Debit
+2026-11-22,Transport expenses,900,Debit

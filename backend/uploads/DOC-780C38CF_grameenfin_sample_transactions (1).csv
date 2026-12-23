@@ -1,0 +1,31 @@
+Date,Description,Amount,Account
+2026-01-01,Opening balance,8500,Bank Account A
+2026-01-03,Monthly salary from ABC Services,18000,Bank Account A
+2026-01-04,House rent payment,-5000,Bank Account A
+2026-01-05,Groceries UPI payment,-1450,Bank Account A
+2026-01-07,Freelance design payment,3500,Bank Account A
+2026-01-09,Electricity bill,-900,Bank Account A
+2026-01-10,Transfer from own savings account,2000,Bank Account A
+2026-01-10,Transfer to own savings account,-2000,Bank Account A
+2026-01-12,Shop sales collection,4200,Bank Account A
+2026-01-12,Shop sales collection,4200,Bank Account A
+2026-01-14,Mobile recharge,-299,Bank Account A
+2026-01-16,Customer payment for repair service,1800,Bank Account A
+2026-01-18,Loan EMI payment,-2500,Bank Account A
+2026-01-20,Family support received,1500,Bank Account A
+2026-01-22,Medical expenses,-750,Bank Account A
+2026-02-01,Monthly salary from ABC Services,18000,Bank Account A
+2026-02-03,House rent payment,-5000,Bank Account A
+2026-02-06,Shop sales collection,5100,Bank Account A
+2026-02-11,UPI payment for groceries,-1650,Bank Account A
+2026-02-15,Freelance writing payment,2800,Bank Account A
+2026-02-18,Loan amount received,10000,Bank Account A
+2026-02-20,Loan EMI payment,-2500,Bank Account A
+2026-02-24,Cash deposit,3000,Bank Account A
+2026-03-01,Monthly salary from ABC Services,18000,Bank Account A
+2026-03-04,House rent payment,-5000,Bank Account A
+2026-03-08,Customer payment for tailoring work,2200,Bank Account A
+2026-03-12,School fee payment,-1800,Bank Account A
+2026-03-16,UPI transfer from family member,1200,Bank Account A
+2026-03-21,Internet bill,-799,Bank Account A
+2026-03-25,Sale of used phone,4500,Bank Account A
